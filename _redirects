@@ -1,0 +1,10 @@
+/api/us /.netlify/functions/usData 200
+/api/usData /.netlify/functions/usData 200
+/api/us-data /.netlify/functions/us-data 200
+/api/vn /.netlify/functions/vnData 200
+/api/vnData /.netlify/functions/vnData 200
+/api/vn-data /.netlify/functions/vn-data 200
+/api/fx /.netlify/functions/fx 200
+/api/fundamentals /.netlify/functions/fundamentals 200
+/api/rates /.netlify/functions/rates 200
+/* /index.html 200

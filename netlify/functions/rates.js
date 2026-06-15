@@ -1,0 +1,2 @@
+const { json } = require('./lib/shared');
+exports.handler=async(event)=>{ if(event.httpMethod==='OPTIONS') return json(200,{ok:true}); return json(200,{ok:true, rates:{US:[{label:'US savings / Fed reference',rate:0.052},{label:'US conservative savings',rate:0.045}], VN:[{label:'VCB deposit reference',rate:0.047},{label:'MB deposit reference',rate:0.052}]}, note:'Reference rates are editable by the user.'},3600); };

@@ -1,0 +1,14 @@
+{
+  "name": "veera-portfolio-optimizer-pixel-mascot-v11-stable",
+  "version": "11.0.0",
+  "description": "Veera v11: gradient pixel landing, bottom-left layer back navigation, stable portal ticker dropdown, autoplay music unlock, static/Netlify/Vercel API fallbacks, and Black-Litterman disabled.",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "start": "netlify dev",
+    "check": "node --check assets/app.js && node --check netlify/functions/usData.js && node --check netlify/functions/vnData.js && node --check netlify/functions/vn-data.js && node --check netlify/functions/fundamentals.js && node --check netlify/functions/fx.js && node --check netlify/functions/rates.js && node --check netlify/functions/lib/shared.js && node --check api/_wrap.js && node --check api/usData.js && node --check api/us-data.js && node --check api/us.js && node --check api/vnData.js && node --check api/vn-data.js && node --check api/vn.js && node --check api/fx.js && node --check api/fundamentals.js && node --check api/rates.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
